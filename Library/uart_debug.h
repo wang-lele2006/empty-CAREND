@@ -1,0 +1,25 @@
+#ifndef UART_DEBUG_H
+#define UART_DEBUG_H
+
+#include "ti_msp_dl_config.h"
+#include <stdio.h>
+
+// Send a single character via UART (non-blocking with timeout)
+void UART_SendChar(char ch);
+
+// Send a string via UART
+void UART_SendString(const char *str);
+
+// Send a signed integer via UART
+void UART_SendInt(int32_t num);
+
+// Send a byte as a hexadecimal string via UART
+void UART_SendHex(uint8_t num);
+
+// Print only yaw value via UART
+void Debug_UART_PrintYaw(float yaw);
+
+void Debug_UART(float number);
+void Debug_UART_PrintFloat(float val);
+
+#endif /* UART_DEBUG_H */
